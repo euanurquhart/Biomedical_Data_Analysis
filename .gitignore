@@ -3,3 +3,12 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 data/raw/
+
+# Virtual environments
+.venv/
+venv/
+
+# R project files
+.Rhistory
+.RData
+.Rproj.user/

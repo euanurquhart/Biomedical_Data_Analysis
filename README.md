@@ -1,0 +1,172 @@
+# Reproducible Analysis of Human Skin and Palate Wound Healing Gene Expression
+
+## Project Overview
+
+This project investigates gene expression changes during wound healing in human skin and palate tissue, using publicly available microarray data.
+
+Oral mucosal tissue, including the palate, can heal with less scarring than skin. Understanding the molecular differences between these tissues may help identify biological processes associated with more regenerative wound healing.
+
+The project uses Python to process, validate and analyse gene expression data from a published human wound-healing study. It aims to develop a reproducible computational workflow and independently explore the underlying dataset.
+
+## Research Background and Data Source
+
+This analysis is based on the study:
+
+**Leonardo, T. R., Chen, L., Schrementi, M. E., Shi, J., Marucha, P. T., Glass, K., & DiPietro, L. A. (2023).** Transcriptional changes in human palate and skin healing. *Wound Repair and Regeneration*, 31(2), 156–170.
+
+[Read the original publication](https://doi.org/10.1111/wrr.13068)
+
+The original study investigated transcriptional responses to injury in human palate and skin tissue over the first seven days following wounding.
+
+The associated gene expression dataset is publicly available through the NCBI Gene Expression Omnibus:
+
+- **GEO accession:** [GSE209609](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE209609)
+- **Organism:** *Homo sapiens*
+- **Experimental platform:** [GPL29499](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL29499)
+- **Data type:** Microarray gene expression
+
+The dataset contains 96 samples from 18 participants (9 female and 9 male), covering two tissue types and five time points:
+
+- Unwounded baseline (0 hours)
+- 6 hours
+- Day 1
+- Day 3
+- Day 7
+
+The processed expression data contain log2 RMA-normalised values.
+
+## Project Objectives
+
+The project is structured into stages:
+
+1. **Data acquisition and exploratory analysis:** Extract and structure the GEO data, validate sample metadata and expression values, investigate sample composition and assess gene annotation coverage.
+2. **Differential expression analysis:** Investigate changes in gene expression over time and differences between tissue types.
+3. **Statistical modelling:** Develop appropriate models that account for the repeated-measures structure of the dataset and address multiple testing.
+4. **Biological interpretation:** Investigate enriched biological pathways and processes associated with wound healing.
+5. **Comparison with the original study:** Compare findings with the published analysis and investigate methodological differences.
+
+The project is ongoing, with the initial data processing and exploratory analysis completed.
+
+## Methods and Tools
+
+The computational workflow uses Python and scientific data analysis libraries.
+
+| Tool | Application |
+|---|---|
+| Python | Data processing and analysis |
+| pandas | Data extraction, manipulation and validation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualisation |
+| Jupyter Notebook | Reproducible analysis and documentation |
+| Git and GitHub | Version control and project management |
+
+The analysis includes:
+
+- Extraction and organisation of sample-level metadata from GEO Series Matrix files.
+- Loading and validation of the processed gene expression matrix.
+- Verification of sample identifiers and consistency between metadata and expression data.
+- Exploratory analysis of expression distributions and sample composition.
+- Integration of gene annotation information.
+- Assessment of annotation coverage and comparison with the original publication.
+
+## Repository Structure
+
+```text
+Biomedical_Data_Analysis/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   └── 01_dataset_exploration.ipynb
+│
+├── scripts/
+│
+├── R/
+│
+├── results/
+│   ├── figures/
+│   └── tables/
+│
+├── .gitignore
+├── environment.yml
+├── requirements.txt
+└── README.md
+```
+
+Raw data files are excluded from version control. They can be obtained from the GEO accession and platform links above.
+
+## Getting Started
+
+### Prerequisites
+
+- Git
+- Miniconda or Anaconda
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Urquad/Biomedical_Data_Analysis.git
+cd Biomedical_Data_Analysis
+```
+
+### 2. Obtain the data
+
+Download the following files:
+
+- GEO Series Matrix: `GSE209609_series_matrix.txt`
+- Platform annotation: `GPL29499_annotation.txt`
+
+Place both files in the `data/raw/` directory, retaining these filenames.
+
+### 3. Set up the Python environment
+
+Create the Conda environment from the provided configuration file:
+
+```bash
+conda env create -f environment.yml
+```
+
+Activate the environment:
+
+```bash
+conda activate wound-healing
+```
+
+### 4. Run the analysis
+
+Open the project in Jupyter Notebook or Visual Studio Code and run:
+
+`notebooks/01_dataset_exploration.ipynb`
+
+Run the notebook sequentially from the first cell to reproduce the Stage 1 data processing and exploratory analysis.
+
+## Current Project Status
+
+**Stage 1 – Data processing and exploratory analysis: Completed**
+
+The initial analysis established a reproducible workflow and validated the processed expression dataset.
+
+Key findings from this stage:
+
+- 20,056 expression features across 96 samples.
+- 18 participants represented in the dataset.
+- 45 skin samples and 51 palate samples.
+- Five sampling time points spanning the first seven days after injury.
+- Sample identifiers and expression matrix structure successfully validated.
+- Gene annotation information integrated and annotation coverage assessed.
+
+### Annotation Coverage and Comparison with the Original Study
+
+During annotation validation, a discrepancy was identified between the number of features with an HGNC gene symbol in the downloaded platform annotation file (18,083) and the number of annotated genes reported in the original publication (18,117). The difference of 34 features has not yet been resolved. All 20,056 expression features have therefore been retained at this stage, with the discrepancy documented for further investigation during subsequent analysis.
+
+Subsequent stages will build on this validated dataset to investigate differential expression, statistical relationships and biological pathways.
+
+## Author
+
+**Euan Douglas Urquhart**
+
+Biomedical Engineering | Computational Biology | Data Analysis
+
+[GitHub](https://github.com/Urquad) · [LinkedIn](https://linkedin.com/in/euanurquhart)
