@@ -6,7 +6,7 @@ This project investigates gene expression changes during wound healing in human 
 
 Oral mucosal tissue, including the palate, can heal with less scarring than skin. Understanding the molecular differences between these tissues may help identify biological processes associated with more regenerative wound healing.
 
-The project uses Python to process, validate and analyse gene expression data from a published human wound-healing study. It aims to develop a reproducible computational workflow and independently explore the underlying dataset.
+The project aims to integrate Python, SQL and R into a reproducible computational workflow for processing, managing and analysing gene expression data from a published human wound-healing study.
 
 ## Research Background and Data Source
 
@@ -47,18 +47,21 @@ The project is structured into stages:
 
 The project is ongoing, with the initial data processing and exploratory analysis completed.
 
-## Methods and Tools
+### Tools and Technologies
 
-The computational workflow uses Python and scientific data analysis libraries.
+| Tool | Application | Status |
+|---|---|---|
+| Python | Data processing and analysis | In use |
+| pandas | Data extraction, manipulation and validation | In use |
+| NumPy | Numerical operations | In use |
+| Matplotlib | Data visualisation | In use |
+| Jupyter Notebook | Reproducible analysis and documentation | In use |
+| SQL / SQLite | Structured data storage, querying and manipulation | Planned |
+| R | Statistical analysis and differential gene expression | Planned |
+| Bioconductor / limma | Microarray analysis and differential expression | Planned |
+| Git and GitHub | Version control and project management | In use |
 
-| Tool | Application |
-|---|---|
-| Python | Data processing and analysis |
-| pandas | Data extraction, manipulation and validation |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualisation |
-| Jupyter Notebook | Reproducible analysis and documentation |
-| Git and GitHub | Version control and project management |
+The project will incorporate Python-based data processing, SQL-based data management and R-based statistical analysis. Additional tools will be introduced as the project progresses.
 
 The analysis includes:
 
