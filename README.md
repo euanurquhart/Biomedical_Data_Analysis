@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-This project investigates gene expression changes during wound healing in human skin and palate tissue, using publicly available microarray data.
+This project involves the computational reanalysis of publicly available gene expression data from a human wound-healing study, investigating transcriptional differences between skin and palate tissue following injury.
 
-Oral mucosal tissue, including the palate, can heal with less scarring than skin. Understanding the molecular differences between these tissues may help identify biological processes associated with more regenerative wound healing.
+Using the dataset published by Leonardo et al. (2023), the analysis examines tissue-specific gene expression patterns over the first seven days of wound healing, with the aim of identifying differentially expressed genes and the biological processes associated with these differences.
 
-The project aims to integrate Python, SQL and R into a reproducible computational workflow for processing, managing and analysing gene expression data from a published human wound-healing study.
+The work is underpinned by a reproducible computational framework combining Python-based data analysis with planned SQL and R integration. Particular emphasis is placed on appropriate statistical methodology, robust data handling and transparent documentation to support the reliability and reproducibility of the findings.
 
 ## Research Background and Data Source
 
@@ -110,7 +110,7 @@ Raw data files are excluded from version control. They can be obtained from the 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Urquad/Biomedical_Data_Analysis.git
+git clone https://github.com/euanurquhart/Biomedical_Data_Analysis.git
 cd Biomedical_Data_Analysis
 ```
 
@@ -172,4 +172,4 @@ Subsequent stages will build on this validated dataset to investigate differenti
 
 Biomedical Engineering | Computational Biology | Data Analysis
 
-[GitHub](https://github.com/Urquad) · [LinkedIn](https://linkedin.com/in/euanurquhart)
+[GitHub](https://github.com/euanurquhart) · [LinkedIn](https://linkedin.com/in/euanurquhart)
