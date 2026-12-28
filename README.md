@@ -82,7 +82,12 @@ Biomedical_Data_Analysis/
 │   └── processed/
 │
 ├── notebooks/
-│   └── 01_dataset_exploration.ipynb
+│   ├── 01_dataset_exploration.ipynb
+│   └── 02_sqlite_database_design_and_management.ipynb
+│
+├── SRC/
+│   ├── __init__.py
+│   └── data_loader.py
 │
 ├── scripts/
 │
@@ -96,7 +101,6 @@ Biomedical_Data_Analysis/
 ├── environment.yml
 ├── requirements.txt
 └── README.md
-```
 
 Raw data files are excluded from version control. They can be obtained from the GEO accession and platform links above.
 
